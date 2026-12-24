@@ -25,7 +25,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E0A5E,50:4B1D87,100:7B4BC4&height=110&section=header&text=Table%20of%20Contents&fontColor=FFFFFF&fontSize=34&fontAlignY=45&animation=fadeIn" width="100%" />
 
 </div>
-
+## Asian Paints Projext(pbix)
+[Power Bi Project](https://drive.google.com/file/d/1yNGtg_R7H5nQu-ysX8lky3UXTlerRJAk/view?usp=sharing)
 1. [Project at a Glance](#project-at-a-glance)
 2. [About the Project](#about-the-project)
 3. [Problem Statement](#problem-statement)
