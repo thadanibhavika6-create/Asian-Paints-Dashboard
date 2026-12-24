@@ -725,7 +725,7 @@ No. This is a learning project built on sample data.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2E0A5E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavika-thadani-450208242/)
 [![GitHub](https://img.shields.io/badge/GitHub-7B4BC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thadanibhavika6-create)
-[![Email](https://img.shields.io/badge/Email-2E0A5E?style=for-the-badge&logo=gmail&logoColor=white)](thadanibhavik6@gmail.com)
+[![Email](https://img.shields.io/badge/Email-2E0A5E?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=thadanibhavika6@gmail.com)
 
 ⭐ If you like this project, please give it a star! ⭐
 
