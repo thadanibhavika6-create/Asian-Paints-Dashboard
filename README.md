@@ -6,7 +6,7 @@
 
 <br/>
 
-[![Watch Video](https://img.shields.io/badge/%E2%96%B6%20Watch%20Video-4B1D87?style=for-the-badge)](https://your-video-link)
+[![Watch Video](https://img.shields.io/badge/%E2%96%B6%20Watch%20Video-4B1D87?style=for-the-badge)](https://drive.google.com/file/d/1UHB-HEyAyoBheXKSYzvzAA5eREZVPywa/view?usp=sharing)
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-2E0A5E?style=for-the-badge)
 ![DAX](https://img.shields.io/badge/DAX-7B4BC4?style=for-the-badge)
